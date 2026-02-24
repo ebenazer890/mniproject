@@ -31,6 +31,7 @@ Deploying with Docker on Render (Option B)
 
 Frontend (Netlify) reminder
 - Host only the static UI on Netlify; point all fetch URLs in the JS to your Render API base (e.g., https://your-service.onrender.com/predict).
+- A ready-to-deploy static UI is in webui/index.html. Set API_BASE at the top of that file to your Render URL, then deploy the webui folder to Netlify (drag/drop or `netlify deploy --dir webui --prod`).
 SMS Spam Detector (Naive Bayes)
 
 Simple, pure-Python Multinomial Naive Bayes classifier for SMS spam detection. Train on the provided sample dataset or your own SMS corpus.
