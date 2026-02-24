@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: sms-spam-detector
+    env: docker
+    plan: free
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    healthCheckPath: /
+    envVars:
+      - key: PORT
+        value: "8000"
